@@ -1,3 +1,5 @@
+![First slide: On Data Selection for LLMs](first_slide.png)
+
 # CMPE 255 Short Story Assignment
 
 **A Cheap Filter Beat the LLMs: What Actually Works When Picking Training Data**
