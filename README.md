@@ -7,5 +7,6 @@ A short, mostly visual look at how training data is selected for language models
 ## Links
 
 - **Medium article:** [Read it on Medium](https://medium.com/@mann.malviya/a-cheap-filter-beat-the-llms-what-actually-works-when-picking-training-data-7b4e6fe9b147)
-- **Slides:** [Coming soon](#)
+- **Slides (Google Slides):** [On Data Selection for LLMs](https://docs.google.com/presentation/d/1nZS7vnTL6UQ0UGc9ZKX7XWy9eBpvwDtNrwwaBCN_6Xw/edit?usp=sharing)
+- **Slides (SlideShare):** [Coming soon](#)
 - **YouTube video:** [Coming soon](#)
